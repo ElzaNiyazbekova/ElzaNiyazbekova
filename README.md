@@ -1,54 +1,58 @@
-<!-- Profile README for ElzaNiyazbekova/ElzaNiyazbekova. Banner by Capsule Render. Badges by Shields.io. -->
+<!-- Original banner artwork. Technology badges by Shields.io. -->
 <p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:EADFFF,55:D6BFF7,100:F8EBFF&amp;height=165&amp;section=header" />
-</p>
-
-<h1 align="center">Hi, I’m Elza ✧</h1>
-
-<p align="center">
-  <strong>Information Systems student · Machine learning &amp; full-stack development</strong>
+  <img src="./profile-banner.svg" width="840" alt="Hello, I’m Elza. Machine learning and full-stack development." />
 </p>
 
 <p align="center">
-  I’m in my third year at KBTU, working toward a career in machine learning engineering.
-  I enjoy exploring data in Python and building the APIs and web interfaces that make it useful.
+  <strong>Information Systems student at KBTU</strong> · Third year
 </p>
 
 <p align="center">
-  <a href="https://github.com/ElzaNiyazbekova?tab=repositories"><img alt="Browse my GitHub repositories" src="https://img.shields.io/badge/Browse%20repositories-55397A?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
+  <a href="#selected-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
+  <a href="mailto:elzaniazbekova@gmail.com">Email</a>
 </p>
 
+I’m working toward a career in machine learning engineering. I like tracing a project from the dataset through to the API or interface people use.
 
-## ✦ What I work with
+## Selected projects
 
-**Machine learning and data**  
-![Python](https://img.shields.io/badge/Python-E9DEFC?style=flat-square&logo=python&logoColor=392654)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-E9DEFC?style=flat-square&logo=scikitlearn&logoColor=392654)
-![NumPy](https://img.shields.io/badge/NumPy-E9DEFC?style=flat-square&logo=numpy&logoColor=392654)
-![Jupyter](https://img.shields.io/badge/Jupyter-E9DEFC?style=flat-square&logo=jupyter&logoColor=392654)
+### [Cosmetics Data Analysis](https://github.com/ElzaNiyazbekova/ML_FINAL) <sub>· in progress</sub>
 
-Audit datasets, build classification models, and expose predictions through an API.
+I audited Sephora catalog and review data, checking which products had usable ingredient lists, prices, and reviews. The project explores how popularity compares with a score based on ingredients and customer feedback.
 
-**Web and databases**  
-![Angular](https://img.shields.io/badge/Angular-E2D2F8?style=flat-square&logo=angular&logoColor=392654)
-![React](https://img.shields.io/badge/React-E2D2F8?style=flat-square&logo=react&logoColor=392654)
-![TypeScript](https://img.shields.io/badge/TypeScript-E2D2F8?style=flat-square&logo=typescript&logoColor=392654)
-![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-E2D2F8?style=flat-square&logo=django&logoColor=392654)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E2D2F8?style=flat-square&logo=postgresql&logoColor=392654)
+### [Tourism IS](https://github.com/ElzaNiyazbekova/Tourism_IS) <sub>· team project</sub>
 
-Build Angular interfaces, develop REST endpoints, and design relational schemas with SQL constraints.
+I designed parts of the relational schema, documented booking data, and worked on SQL constraints and review eligibility rules for a tourism booking platform.
 
-**APIs and tooling**  
-![FastAPI](https://img.shields.io/badge/FastAPI-F1E5FC?style=flat-square&logo=fastapi&logoColor=392654)
-![Docker](https://img.shields.io/badge/Docker-F1E5FC?style=flat-square&logo=docker&logoColor=392654)
-![Git](https://img.shields.io/badge/Git-F1E5FC?style=flat-square&logo=git&logoColor=392654)
+### [ML Prediction API](https://github.com/ElzaNiyazbekova/ML/tree/main/6practice)
 
-Package applications in Docker and track changes with Git.
+I packaged a scikit-learn logistic regression model with Joblib and built a Dockerized FastAPI app to serve predictions.
+
+### [Multilingual Portfolio](https://github.com/ElzaNiyazbekova/SOFTIK)
+
+I built a personal site in English, Russian, and Kazakh with a clickable room map, static HTML and CSS, and locally hosted React.
+
+## Tech stack
+
+**Data and ML**  
+![Python](https://img.shields.io/badge/Python-ECE0FA?style=flat-square&logo=python&logoColor=422C5B)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ECE0FA?style=flat-square&logo=scikitlearn&logoColor=422C5B)
+![NumPy](https://img.shields.io/badge/NumPy-ECE0FA?style=flat-square&logo=numpy&logoColor=422C5B)
+![Jupyter](https://img.shields.io/badge/Jupyter-ECE0FA?style=flat-square&logo=jupyter&logoColor=422C5B)
+
+**Web, APIs, and databases**  
+![TypeScript](https://img.shields.io/badge/TypeScript-E2D0F6?style=flat-square&logo=typescript&logoColor=422C5B)
+![Angular](https://img.shields.io/badge/Angular-E2D0F6?style=flat-square&logo=angular&logoColor=422C5B)
+![React](https://img.shields.io/badge/React-E2D0F6?style=flat-square&logo=react&logoColor=422C5B)
+![Django REST Framework](https://img.shields.io/badge/Django%20REST%20Framework-E2D0F6?style=flat-square&logo=django&logoColor=422C5B)
+![FastAPI](https://img.shields.io/badge/FastAPI-E2D0F6?style=flat-square&logo=fastapi&logoColor=422C5B)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-E2D0F6?style=flat-square&logo=postgresql&logoColor=422C5B)
+
+**Tooling**  
+![Docker](https://img.shields.io/badge/Docker-F2E8FA?style=flat-square&logo=docker&logoColor=422C5B)
+![Git](https://img.shields.io/badge/Git-F2E8FA?style=flat-square&logo=git&logoColor=422C5B)
 
 <p align="center">
-  <a href="mailto:elzaniazbekova@gmail.com"><strong>Email me</strong></a> · <a href="https://github.com/ElzaNiyazbekova?tab=repositories">More on GitHub</a>
-</p>
-
-<p align="center">
-  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:EADFFF,55:D6BFF7,100:F8EBFF&amp;height=90&amp;section=footer" />
+  <a href="https://github.com/ElzaNiyazbekova?tab=repositories">Browse all repositories ↗</a>
 </p>
