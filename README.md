@@ -1,6 +1,6 @@
 <!-- Original banner artwork. Technology badges by Shields.io. -->
 <p align="center">
-  <img src="./profile-banner.svg" width="840" alt="Hello, I’m Elza. Machine learning and full-stack development." />
+  <img src="/Users/elzaniyazbekova/Desktop/profile-banner.svg" width="840" alt="Hello, I’m Elza. Machine learning and full-stack development." />
 </p>
 
 <p align="center">
